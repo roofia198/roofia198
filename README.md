@@ -45,9 +45,6 @@ A personal space to showcase my skills, introduction and creative work.
 <a href="https://roofia198.github.io/my-portfolio/">
 <img src="https://img.shields.io/badge/VIEW%20LIVE%20WEBSITE-8A2BE2?style=for-the-badge&logo=githubpages&logoColor=white" />
 </a>
-<a href="https://tareekhnama01.blogspot.com/2026/12/ancient-history-ancient-history.html">
-<img src="https://img.shields.io/badge/VIEW%20LIVE%20WEBSITE-8A2BE2?style=for-the-badge&logo=githubpages&logoColor=white" />
-</a>
 </div>
 
 ---
