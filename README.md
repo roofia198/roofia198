@@ -1,156 +1,189 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:16002B,50:5420A8,100:BB86FC&text=ROOFIA&fontSize=65&fontColor=FFFFFF&stroke=FFFFFF&strokeWidth=1&animation=fadeIn&fontAlignY=45&desc=Digital%20Marketing%20%7C%20Web%20Development%20%7C%20Creative%20Design&descSize=15&descAlignY=65" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D0D16&height=180&section=header&text=ROOFIA&fontSize=75&fontColor=CF9FFF&fontAlignY=45&desc=CREATIVE%20MIND%20%7C%20DIGITAL%20WORLD&descSize=13&descColor=FFFFFF&descAlignY=75" width="100%"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&duration=3000&pause=1000&color=C69BFF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Aspiring+Digital+Marketer;Exploring+Web+Development;Learning+%7C+Creating+%7C+Growing" />
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=19&duration=3000&pause=1000&color=E0B0FF&center=true&vCenter=true&width=650&lines=Digital+Marketing+Enthusiast;Web+Design+%26+Development;Creative+Thinker+%26+Learner;Turning+Ideas+Into+Reality" />
 
 <br/><br/>
 
 <a href="https://roofia198.github.io/my-portfolio/">
-<img src="https://img.shields.io/badge/MY_PORTFOLIO-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<img src="https://img.shields.io/badge/PORTFOLIO-BC8CFF?style=for-the-badge&logo=googlechrome&logoColor=black"/>
 </a>
 <a href="https://tareekhnama01.blogspot.com/">
-<img src="https://img.shields.io/badge/MY_BLOG-FF5722?style=for-the-badge&logo=blogger&logoColor=white" />
+<img src="https://img.shields.io/badge/MY_BLOG-FF69B4?style=for-the-badge&logo=blogger&logoColor=white"/>
+</a>
+<a href="https://github.com/roofia198">
+<img src="https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
-<br/><br/>
+</div>
 
-<img src="https://komarev.com/ghpvc/?username=roofia198&label=PROFILE%20VIEWS&color=8A2BE2&style=flat-square" />
+<br/>
+
+<h2 align="center">✧ WHO AM I?</h2>
+
+<div align="center">
+
+### Hey there! I'm Roofia 👋
+
+**Digital Marketing Enthusiast | Web Designer | Creative Learner**
+
+I love combining creativity with technology to build meaningful digital experiences.
+
+I'm exploring the world of digital marketing, web development and website creation while continuously developing my technical skills.
+
+</div>
+
+<br/>
+
+<table>
+<tr>
+<td width="50%">
+
+### ✦ My Interests
+
+- Web Development
+- Digital Marketing
+- Website Designing
+- Creative Projects
+- Content Creation
+
+</td>
+<td width="50%">
+
+### ✦ My Goals
+
+- Build creative websites
+- Improve coding skills
+- Explore digital technologies
+- Create meaningful projects
+- Keep learning every day
+
+</td>
+</tr>
+</table>
+
+---
+
+<h2 align="center">✧ MY TECH STACK</h2>
+
+<h3 align="center">WEB DEVELOPMENT</h3>
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
+
+</div>
+
+<h3 align="center">WEBSITE PLATFORMS</h3>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/WORDPRESS-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/>
+<img src="https://img.shields.io/badge/BLOGGER-FF5722?style=for-the-badge&logo=blogger&logoColor=white"/>
+
+</div>
+
+<h3 align="center">MICROSOFT OFFICE</h3>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/WORD-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXCEL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/POWERPOINT-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white"/>
 
 </div>
 
 ---
 
-## ✦ ABOUT ME
+<h2 align="center">✧ MY CREATIVE SPACE</h2>
 
-Hello! I'm **Roofia** 👋
+<table>
+<tr>
+<td width="50%" align="center">
 
-I'm an aspiring Digital Marketer with a passion for technology, web development and creative design.
+### 🌐 MY PORTFOLIO
 
-I enjoy learning new technologies, building websites, exploring digital platforms and developing creative ideas into real-world projects.
-
-- 💻 Learning and exploring web technologies.
-- 📈 Developing my knowledge of Digital Marketing.
-- 🎨 Interested in creative design and website development.
-- 🌱 Always looking for opportunities to learn and grow.
-- 🚀 Building my skills through practical projects.
-
----
-
-## ✦ TECHNICAL SKILLS
-
-<p align="left">
-
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
-<img src="https://img.shields.io/badge/Blogger-FF5722?style=for-the-badge&logo=blogger&logoColor=white" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/MS_Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white" />
-<img src="https://img.shields.io/badge/MS_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-<img src="https://img.shields.io/badge/MS_PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" />
-
-</p>
-
----
-
-## ✦ DESIGN & CREATIVE TOOLS
-
-<p align="left">
-<img src="https://img.shields.io/badge/CorelDRAW-00A651?style=for-the-badge&logo=coreldraw&logoColor=white" />
-<img src="https://img.shields.io/badge/InPage-8A2BE2?style=for-the-badge" />
-<img src="https://img.shields.io/badge/PageMaker-ED1C24?style=for-the-badge" />
-</p>
-
----
-
-## ✦ FEATURED PROJECTS
-
-<div align="center">
-
-### 🌐 Personal Portfolio Website
-
-A personal website showcasing my introduction, skills and creative work.
+A personal website showcasing my introduction, skills and creative journey.
 
 <a href="https://roofia198.github.io/my-portfolio/">
-<img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-8A2BE2?style=for-the-badge&logo=githubpages&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPLORE_NOW-C084FC?style=for-the-badge&logo=googlechrome&logoColor=black"/>
 </a>
 
-<br/><br/>
+</td>
+<td width="50%" align="center">
 
-### 📚 Tareekh Nama – Historical Blog
+### 📖 TAREEKH NAMA
 
-A history-focused blog featuring articles about ancient civilizations, Arabia, Yemen and Islamic history.
+My historical blog exploring ancient civilizations, Arabian history and Islamic history.
 
 <a href="https://tareekhnama01.blogspot.com/">
-<img src="https://img.shields.io/badge/EXPLORE_TAREEKH_NAMA-FF5722?style=for-the-badge&logo=blogger&logoColor=white" />
+<img src="https://img.shields.io/badge/READ_BLOG-FF69B4?style=for-the-badge&logo=blogger&logoColor=white"/>
 </a>
 
-</div>
+</td>
+</tr>
+</table>
 
 ---
 
-## ✦ CURRENT LEARNING
-
-| Category | Learning Focus |
-|:---|:---|
-| Web Development | HTML, CSS & JavaScript |
-| Digital Marketing | Digital Marketing Fundamentals |
-| Website Management | WordPress & Blogger |
-| Computer Applications | MS Word, Excel & PowerPoint |
-| Creative Design | CorelDRAW, InPage & PageMaker |
-
----
-
-## ✦ GITHUB STATISTICS
+<h2 align="center">✧ MY LEARNING JOURNEY</h2>
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=roofia198&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=roofia198&layout=compact&theme=midnight-purple&hide_border=true" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=roofia198&theme=midnight-purple&hide_border=true" width="90%" />
+| FIELD | CURRENT FOCUS |
+|:---:|:---|
+| 💻 Development | HTML, CSS, JavaScript |
+| 🌐 Platforms | WordPress, Blogger |
+| 📊 Productivity | MS Word, Excel, PowerPoint |
+| 📈 Marketing | Digital Marketing |
+| 🎨 Creativity | Website Design |
 
 </div>
 
 ---
 
-## ✦ LET'S CONNECT
+<h2 align="center">✧ GITHUB INSIGHTS</h2>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=roofia198&show_icons=true&theme=radical&hide_border=true&bg_color=0D0D16&title_color=C084FC&icon_color=FF69B4&text_color=FFFFFF"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=roofia198&layout=compact&theme=radical&hide_border=true&bg_color=0D0D16&title_color=C084FC&text_color=FFFFFF"/>
+
+<br/><br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=roofia198&theme=radical&hide_border=true&background=0D0D16&ring=C084FC&fire=FF69B4&currStreakLabel=C084FC"/>
+
+</div>
+
+---
+
+<h2 align="center">✧ CONNECT WITH ME</h2>
 
 <div align="center">
 
 <a href="https://github.com/roofia198">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://roofia198.github.io/my-portfolio/">
-<img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<img src="https://img.shields.io/badge/MY_WEBSITE-BC8CFF?style=for-the-badge&logo=googlechrome&logoColor=black"/>
 </a>
 
 <a href="https://tareekhnama01.blogspot.com/">
-<img src="https://img.shields.io/badge/Blogger-FF5722?style=for-the-badge&logo=blogger&logoColor=white" />
+<img src="https://img.shields.io/badge/BLOGGER-FF5722?style=for-the-badge&logo=blogger&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-### ✨ Thanks for visiting my profile!
+### ✨ THANK YOU FOR VISITING!
 
-**Dream Big • Keep Learning • Create Something Amazing**
+*Stay Curious. Keep Learning. Keep Creating.*
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:BB86FC,50:5420A8,100:16002B&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:8A2BE2,100:0D0D16&height=130&section=footer" width="100%"/>
 
 </div>
