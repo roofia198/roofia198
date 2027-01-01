@@ -59,6 +59,15 @@ A personal space to showcase my skills, introduction and creative work.
 <a href="https://roofia198.github.io/my-portfolio/">
 <img src="https://img.shields.io/badge/VIEW%20LIVE%20WEBSITE-8A2BE2?style=for-the-badge&logo=githubpages&logoColor=white" />
 </a>
+
+### Blogger Website
+
+A historical blog where I share articles about history, culture and civilization.
+
+<a href="https://tareekhnama01.blogspot.com/" target="_blank">
+  <img src="https://img.shields.io/badge/VISIT%20MY%20BLOGGER-FF5722?style=for-the-badge&logo=blogger&logoColor=white" />
+</a>
+
 </div>
 
 ---
