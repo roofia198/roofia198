@@ -33,6 +33,7 @@ I enjoy exploring new ideas, learning digital skills and turning creativity into
 
 
 
+
 ## ✦ TECHNICAL SKILLS
 
 <p align="left">
@@ -41,8 +42,11 @@ I enjoy exploring new ideas, learning digital skills and turning creativity into
   <img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/WORDPRESS-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
   <img src="https://img.shields.io/badge/BLOGGER-FF5722?style=for-the-badge&logo=blogger&logoColor=white" />
-  <img src="https://img.shields.io/badge/MS_OFFICE-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white" />
+  <img src="https://img.shields.io/badge/MS_WORD-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white" />
+  <img src="https://img.shields.io/badge/MS_EXCEL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+  <img src="https://img.shields.io/badge/MS_POWERPOINT-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" />
 </p>
+
 
 ## ✦ FEATURED PROJECT
 
